@@ -1,0 +1,12 @@
+bronze_raw/
+bronze_csv_gz/
+*.csv.gz
+*.zip
+
+# keys and local settings
+*.json
+.env
+
+__pycache__/
+.venv/
+.DS_Store

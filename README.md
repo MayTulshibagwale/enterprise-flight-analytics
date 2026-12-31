@@ -19,7 +19,7 @@ For January 2024 to December 2025, across 14.1 million flights:
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TB
   A[BTS monthly files] --> B[Python scripts]
   B --> C[(Bronze<br/>Cloud Storage)]
   C --> D[(Silver<br/>flights_cleaned<br/>business view)]
